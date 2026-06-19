@@ -1,0 +1,24 @@
+# ============================================================
+# Contact Book Manager — .gitignore
+# ============================================================
+
+venv/
+env/
+__pycache__/
+*.pyc
+*.pyo
+
+.pytest_cache/
+.coverage
+htmlcov/
+
+.vscode/settings.json
+.idea/
+
+.DS_Store
+Thumbs.db
+
+# --- Personal contact data — keep this local, don't share! ---
+contacts.csv
+contacts_export.csv
+*_export.csv

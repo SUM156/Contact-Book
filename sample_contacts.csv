@@ -1,0 +1,201 @@
+id,name,phone,email,category,notes
+1,Ali Khan,0300-1234567,ali.khan@example.com,Work,Team lead at office
+2,Sara Ahmed,0321-9876543,sara.ahmed@example.com,Family,Cousin - lives in Lahore
+3,Bilal Hussain,0333-5551234,,Friend,Met at university
+4,Ayesha Malik,0345-7778888,ayesha.m@example.com,Work,HR Department
+5,Hamza Sheikh,0312-4445566,hamza.s@example.com,Friend,Gym buddy
+6,Noor Fatima,0301-2223344,noor.fatima@example.com,Work,Project manager
+7,Rizwan Khan,0302-5556677,rizwan.k@example.com,Client,Long-term client
+8,Zara Iqbal,0303-8889900,zara.iqbal@example.com,Family,Sister - lives in Karachi
+9,Muhammad Usman,0304-1112233,m.usman@example.com,Friend,College friend
+10,Sana Nadeem,0305-4445566,sana.nadeem@example.com,Work,Sales executive
+11,Omar Sheikh,0306-7778899,omar.sheikh@example.com,Vendor,Office supplies
+12,Maria Ali,0307-1233344,maria.ali@example.com,Social,Book club member
+13,Yasir Raza,0308-5557788,yasir.raza@example.com,Work,Marketing lead
+14,Hira Javed,0309-8889901,hira.javed@example.com,Friend,Weekend hiking buddy
+15,Adnan Malik,0310-2224455,adnan.malik@example.com,Family,Brother - lives in Islamabad
+16,Laila Khan,0311-4446677,laila.k@example.com,Client,New account contact
+17,Shahid Ahmed,0312-7778899,shahid.ahmed@example.com,Work,IT support
+18,Kiran Sethi,0313-1234455,kiran.sethi@example.com,Health,Dentist appointment contact
+19,Tariq Jamil,0314-5557789,tariq.jamil@example.com,Travel,Travel agent
+20,Mehwish Noor,0315-8889902,mehwish.noor@example.com,Friend,School reunion planner
+21,Zainab Hussain,0316-2225566,zainab.hussain@example.com,Family,Aunt - family event planner
+22,Ali Syed,0317-4446688,ali.syed@example.com,Vendor,Website hosting
+23,Ayesha Khan,0318-7778890,ayesha.k@example.com,Work,Product designer
+24,Faisal Raza,0319-1235567,faisal.raza@example.com,Friend,College project partner
+25,Amna Qureshi,0320-5557790,amna.qureshi@example.com,Client,Accounting services
+26,Usama Bhatti,0321-8889903,usama.bhatti@example.com,Work,Development lead
+27,Anum Shah,0322-2225567,anum.shah@example.com,Family,Cousin living abroad
+28,Hassan Tariq,0323-4446699,hassan.tariq@example.com,Social,Photography club
+29,Rabia Khan,0324-7778891,rabia.khan@example.com,Health,Pediatrician's office
+30,Saad Ali,0325-1235568,saad.ali@example.com,Friend,Former roommate
+31,Nadia Jamil,0326-5557791,nadia.jamil@example.com,Work,QA specialist
+32,Kamran Iqbal,0327-8889904,kamran.iqbal@example.com,Client,Legal advisor
+33,Sadia Hussain,0328-2225568,sadia.hussain@example.com,Family,Grandmother's caretaker
+34,Aliya Farooqi,0329-4446700,aliya.farooqi@example.com,Work,Content strategist
+35,Yousuf Zaman,0330-7778892,yousuf.zaman@example.com,Travel,Tour operator
+36,Fatima Saeed,0331-1235569,fatima.saeed@example.com,Social,Badminton team
+37,Imran Chaudhry,0332-5557792,imran.chaudhry@example.com,Health,General physician
+38,Neha Malik,0333-8889905,neha.malik@example.com,Friend,Gardening group
+39,Zeeshan Khan,0334-2225569,zeeshan.khan@example.com,Client,Software retention
+40,Mariam Nisar,0335-4446701,mariam.nisar@example.com,Work,Customer success
+41,Rahim Ahmed,0336-7778893,rahim.ahmed@example.com,Family,Uncle - retired officer
+42,Farah Azam,0337-1235570,farah.azam@example.com,Work,HR recruiter
+43,Shanzay Ali,0338-5557793,shanzay.ali@example.com,Friend,Book exchange buddy
+44,Ahsan Javed,0339-8889906,ahsan.javed@example.com,Vendor,Printing services
+45,Muniza Khan,0340-2225570,muniza.khan@example.com,Social,Kitchen club
+46,Sufyan Raza,0341-4446702,sufyan.raza@example.com,Travel,Outbound coordinator
+47,Hamna Farooq,0342-7778894,hamna.farooq@example.com,Health,Nutritionist
+48,Akbar Sheikh,0343-1235571,akbar.sheikh@example.com,Friend,Neighborhood cricket
+49,Tania Zafar,0344-5557794,tania.zafar@example.com,Client,Event planner contact
+50,Fawad Mir,0345-8889907,fawad.mir@example.com,Work,Finance partner
+51,Noor Jahan,0346-2225571,noor.jahan@example.com,Family,Mother - Karachi home
+52,Irfan Malik,0347-4446703,irfan.malik@example.com,Work,Operations manager
+53,Mona Riaz,0348-7778895,mona.riaz@example.com,Friend,Coffee meetup
+54,Hasan Khan,0349-1235572,hasan.khan@example.com,Vendor,Stationery supplier
+55,Mahira Siddiqui,0350-5557795,mahira.siddiqui@example.com,Health,Ophthalmologist
+56,Zohaib Ahmed,0351-8889908,zohaib.ahmed@example.com,Travel,Car rental service
+57,Shabana Qureshi,0352-2225572,shabana.qureshi@example.com,Family,Cousin in Islamabad
+58,Zarar Abbas,0353-4446704,zarar.abbas@example.com,Work,Data analyst
+59,Rabeeya Khan,0354-7778896,rabeeya.khan@example.com,Social,Volunteer coordinator
+60,Owais Raza,0355-1235573,owais.raza@example.com,Friend,Music band
+61,Huma Babar,0356-5557796,huma.babar@example.com,Client,Interior designer
+62,Shahid Mirza,0357-8889909,shahid.mirza@example.com,Work,System architect
+63,Hania Shah,0358-2225573,hania.shah@example.com,Health,Dermatologist
+64,Abrar Jahan,0359-4446705,abrar.jahan@example.com,Friend,Running club
+65,Khalid Azam,0360-7778897,khalid.azam@example.com,Work,Legal compliance
+66,Meera Nasir,0361-1235574,meera.nasir@example.com,Social,Art workshop
+67,Usman Farooqi,0362-5557797,usman.farooqi@example.com,Family,Father's cousin
+68,Nazish Ahmed,0363-8889910,nazish.ahmed@example.com,Vendor,Catering services
+69,Samiya Butt,0364-2225574,samiya.butt@example.com,Travel,Flight booking agent
+70,Adeel Khan,0365-4446706,adeel.khan@example.com,Friend,Startup mentor
+71,Minahil Malik,0366-7778898,minahil.malik@example.com,Work,Admin assistant
+72,Bilal Shaikh,0367-1235575,bilal.shaikh@example.com,Health,Physiotherapist
+73,Samina Riaz,0368-5557798,samina.riaz@example.com,Family,Neighbor
+74,Hassan Ali,0369-8889911,hassan.ali@example.com,Social,Photography mentor
+75,Ayesha Zafar,0370-2225575,ayesha.zafar@example.com,Client,Digital marketing
+76,Umer Farid,0371-4446707,umer.farid@example.com,Work,UX researcher
+77,Saba Iqbal,0372-7778899,saba.iqbal@example.com,Friend,Painting class
+78,Muhammad Nadeem,0373-1235576,m.nadeem@example.com,Vendor,Security services
+79,Samreen Khan,0374-5557799,samreen.khan@example.com,Health,Orthodontist
+80,Rizwana Tariq,0375-8889912,rizwana.tariq@example.com,Travel,Tour guide
+81,Junaid Mir,0376-2225576,junaid.mir@example.com,Family,Uncle in USA
+82,Ghazala Bhatti,0377-4446708,ghazala.bhatti@example.com,Work,HRBP
+83,Areeba Saeed,0378-7778900,areeba.saeed@example.com,Friend,Film club
+84,Faizan Shah,0379-1235577,faizan.shah@example.com,Vendor,Freight forwarder
+85,Maryam Khan,0380-5557800,maryam.khan@example.com,Social,Running buddy
+86,Sheraz Amin,0381-8889913,sheraz.amin@example.com,Health,Chiropractor
+87,Rabia Khan,0382-2225577,rabia.khan2@example.com,Family,Second cousin
+88,Mehreen Ijaz,0383-4446709,mehreen.ijaz@example.com,Work,Product owner
+89,Javeria Hassan,0384-7778901,javeria.hassan@example.com,Friend,Cookout planner
+90,Aleem Butt,0385-1235578,aleem.butt@example.com,Travel,Road trip coordinator
+91,Shahmeer Qureshi,0386-5557801,shahmeer.qureshi@example.com,Work,CRM specialist
+92,Ayesha Imran,0387-8889914,ayesha.imran@example.com,Social,Bike riding group
+93,Mustafa Rehman,0388-2225578,mustafa.rehman@example.com,Family,Uncle in London
+94,Rashida Khan,0389-4446710,rashida.khan@example.com,Health,Pharmacy contact
+95,Zain Ali,0390-7778902,zain.ali@example.com,Friend,Software bootcamp
+96,Shazia Siddiqi,0391-1235579,shazia.siddiqi@example.com,Vendor,Event lighting
+97,Wajid Anwar,0392-5557802,wajid.anwar@example.com,Work,Procurement
+98,Ayesha Shah,0393-8889915,ayesha.shah2@example.com,Family,Mother's sister
+99,Ali Raza,0394-2225579,ali.raza@example.com,Client,Corporate training
+100,Sadia Imran,0395-4446711,sadia.imran@example.com,Social,Mentorship group
+101,Naveed Khan,0396-7778903,naveed.khan@example.com,Health,Clinic owner
+102,Aimen Javed,0397-1235580,aimen.javed@example.com,Friend,Language exchange
+103,Shehryar Malik,0398-5557803,shehryar.malik@example.com,Work,Back-end developer
+104,Mariam Saeed,0399-8889916,mariam.saeed2@example.com,Family,Daughter
+105,Zoya Ali,0400-2225580,zoya.ali@example.com,Vendor,Cake supplier
+106,Faisal Tariq,0401-4446712,faisal.tariq@example.com,Travel,Train bookings
+107,Sania Ahmed,0402-7778904,sania.ahmed@example.com,Social,Charity organizer
+108,Shayan Khan,0403-1235581,shayan.khan@example.com,Friend,Gaming group
+109,Hadiya Mir,0404-5557804,hadiya.mir@example.com,Work,Technical writer
+110,Qasim Yousaf,0405-8889917,qasim.yousaf@example.com,Health,Cardiologist
+111,Haniya Farooq,0406-2225581,haniya.farooq@example.com,Family,Cousin in Canada
+112,Saima Khan,0407-4446713,saima.khan@example.com,Vendor,Florist
+113,Zubair Azam,0408-7778905,zubair.azam@example.com,Social,Digital art group
+114,Athar Siddiqui,0409-1235582,athar.siddiqui@example.com,Work,Database admin
+115,Rabia Iqbal,0410-5557805,rabia.iqbal2@example.com,Travel,Hotel concierge
+116,Sheraz Khan,0411-8889918,sheraz.khan2@example.com,Friend,Film festival buddy
+117,Hafsa Noor,0412-2225582,hafsa.noor@example.com,Health,Wellness coach
+118,Talha Raza,0413-4446714,talha.raza@example.com,Client,Vendor relationship
+119,Iqra Malik,0414-7778906,iqra.malik@example.com,Family,Sister in law
+120,Usman Ahmed,0415-1235583,usman.ahmed@example.com,Social,Community leader
+121,Zara Khan,0416-5557806,zara.khan2@example.com,Work,Social media manager
+122,Aliya Ahmed,0417-8889919,aliya.ahmed@example.com,Friend,Study group
+123,Rameen Farid,0418-2225583,rameen.farid@example.com,Vendor,Audio/visual rental
+124,Faisal Sheikh,0419-4446715,faisal.sheikh@example.com,Travel,Passport services
+125,Sana Riaz,0420-7778907,sana.riaz2@example.com,Health,Wellness clinic
+126,Mansoor Iqbal,0421-1235584,mansoor.iqbal@example.com,Family,Uncle in UAE
+127,Aleeza Khan,0422-5557807,aleeza.khan@example.com,Social,Podcast guest
+128,Amir Saleem,0423-8889920,amir.saleem@example.com,Work,Customer support
+129,Zunaira Mir,0424-2225584,zunaira.mir@example.com,Friend,Concert partner
+130,Faraz Nadeem,0425-4446716,faraz.nadeem@example.com,Client,Recruitment agency
+131,Mahnoor Ali,0426-7778908,mahnoor.ali@example.com,Vendor,Photography equipment
+132,Nadeem Arshad,0427-1235585,nadeem.arshad@example.com,Work,Lead engineer
+133,Ramsha Khan,0428-5557808,ramsha.khan@example.com,Family,Aunt in Peshawar
+134,Muhammad Bilal,0429-8889921,muhammad.bilal@example.com,Social,Cycling club
+135,Ayesha Nadeem,0430-2225585,ayesha.nadeem2@example.com,Health,Speech therapist
+136,Saad Yusuf,0431-4446717,saad.yusuf@example.com,Client,Graphic designer
+137,Ayesha Qadir,0432-7778909,ayesha.qadir@example.com,Work,Content editor
+138,Bilal Khan,0433-1235586,bilal.khan2@example.com,Friend,Neighborhood chess
+139,Noor Zafar,0434-5557809,noor.zafar@example.com,Travel,Hiking guide
+140,Javeria Khalid,0435-8889922,javeria.khalid@example.com,Vendor,Beauty salon
+141,Sohail Ahmed,0436-2225586,sohail.ahmed@example.com,Family,Brother-in-law
+142,Huma Nisar,0437-4446718,huma.nisar@example.com,Social,Safety volunteer
+143,Aliya Riaz,0438-7778910,aliya.riaz@example.com,Work,Event coordinator
+144,Usman Sheikh,0439-1235587,usman.sheikh@example.com,Friend,Technology meetup
+145,Zara Saeed,0440-5557810,zara.saeed@example.com,Health,Physician assistant
+146,Raisa Khan,0441-8889923,raisa.khan@example.com,Client,Financial planning
+147,Adil Malik,0442-2225587,adil.malik@example.com,Work,Operations analyst
+148,Samina Iqbal,0443-4446719,samina.iqbal2@example.com,Family,Grandfather
+149,Hamza Ali,0444-7778911,hamza.ali2@example.com,Social,Startup founder
+150,Shazia Zahid,0445-1235588,shazia.zahid@example.com,Travel,Airport taxi
+151,Rahat Ahmed,0446-5557811,rahat.ahmed@example.com,Work,Business analyst
+152,Nimra Khan,0447-8889924,nimra.khan@example.com,Friend,Dance class
+153,Abdullah Hassan,0448-2225588,abdullah.hassan@example.com,Health,Acupuncturist
+154,Shanzeel Farooqi,0449-4446720,shanzeel.farooqi@example.com,Vendor,IT hardware
+155,Eman Ali,0450-7778912,eman.ali@example.com,Family,Niece
+156,Zahid Raza,0451-1235589,zahid.raza@example.com,Social,Local meetup
+157,Humaira Shah,0452-5557812,humaira.shah@example.com,Work,Training manager
+158,Farhan Qureshi,0453-8889925,farhan.qureshi@example.com,Friend,Movie nights
+159,Ayesha Khan,0454-2225589,ayesha.khan3@example.com,Health,Pediatric nurse
+160,Yasir Ali,0455-4446721,yasir.ali@example.com,Travel,Bus booking agent
+161,Naima Bashir,0456-7778913,naima.bashir@example.com,Family,School parent
+162,Saeed Anwar,0457-1235590,saeed.anwar@example.com,Work,Logistics coordinator
+163,Manaal Khan,0458-5557813,manaal.khan@example.com,Social,Community garden
+164,Hassan Noor,0459-8889926,hassan.noor@example.com,Health,Chiropractic clinic
+165,Amir Shoaib,0460-2225590,amir.shoaib@example.com,Client,Brand consultant
+166,Ayesha Rafi,0461-4446722,ayesha.rafi@example.com,Friend,Language tutor
+167,Tanveer Qureshi,0462-7778914,tanveer.qureshi@example.com,Vendor,Signage company
+168,Nimra Javed,0463-1235591,nimra.javed2@example.com,Work,Compliance officer
+169,Sajjad Khan,0464-5557814,sajjad.khan@example.com,Travel,Hotel partnerships
+170,Samina Ali,0465-8889927,samina.ali2@example.com,Family,Cousin in Delhi
+171,Rashid Malik,0466-2225591,rashid.malik@example.com,Social,Entrepreneur meetup
+172,Mariyam Zafar,0467-4446723,mariyam.zafar@example.com,Health,Dietician
+173,Arshad Iqbal,0468-7778915,arshad.iqbal@example.com,Work,Security manager
+174,Sadia Khan,0469-1235592,sadia.khan2@example.com,Friend,Photography walks
+175,Zeeshan Nadeem,0470-5557815,zeeshan.nadeem@example.com,Vendor,Office cleaning
+176,Alina Ashraf,0471-8889928,alina.ashraf@example.com,Family,Niece
+177,Khurram Shah,0472-2225592,khurram.shah@example.com,Travel,Ferry service
+178,Hafsa Mir,0473-4446724,hafsa.mir@example.com,Work,Procurement analyst
+179,Asad Raza,0474-7778916,asad.raza@example.com,Social,Cooking club
+180, Rabia Ahmad,0475-1235593,rabia.ahmad@example.com,Health,Physiotherapy
+181,Najwa Hassan,0476-5557816,najwa.hassan@example.com,Client,Legal counsel
+182,Mohsin Ali,0477-8889929,mohsin.ali@example.com,Friend,Volleyball team
+183,Aliya Qureshi,0478-2225593,aliya.qureshi2@example.com,Work,Research analyst
+184,Taimoor Anwar,0479-4446725,taimoor.anwar@example.com,Family,Brother in Lahore
+185,Nida Farooq,0480-7778917,nida.farooq@example.com,Social,Charity volunteer
+186,Zubair Malik,0481-1235594,zubair.malik@example.com,Health,Ophthalmic dispenser
+187,Safia Shah,0482-5557817,safia.shah@example.com,Vendor,Office furniture
+188,Sultan Riaz,0483-8889930,sultan.riaz@example.com,Travel,Tourism board
+189,Ayesha Mir,0484-2225594,ayesha.mir@example.com,Work,Event planner
+190,Shahid Ali,0485-4446726,shahid.ali2@example.com,Family,Uncle in Dubai
+191,Maria Noor,0486-7778918,maria.noor@example.com,Friend,Music teacher
+192,Usama Jamil,0487-1235595,usama.jamil@example.com,Vendor,Printing press
+193,Sanam Khan,0488-5557818,sanam.khan@example.com,Health,Dental hygienist
+194,Irfan Qureshi,0489-8889931,irfan.qureshi@example.com,Social,Startup judge
+195,Laraib Ahmed,0490-2225595,laraib.ahmed@example.com,Client,Training partner
+196,Zainab Malik,0491-4446727,zainab.malik@example.com,Friend,Art studio
+197,Ahsan Raza,0492-7778919,ahsan.raza2@example.com,Work,Data engineer
+198,Sahar Sheikh,0493-1235596,sahar.sheikh@example.com,Family,Grand aunt
+199,Faiza Khan,0494-5557819,faiza.khan@example.com,Travel,Cruise agent
+200,Aamir Hussain,0495-8889932,aamir.hussain@example.com,Social,Film club organizer

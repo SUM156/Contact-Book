@@ -1,0 +1,8 @@
+# ============================================================
+# Contact Book Manager — requirements.txt
+# ============================================================
+
+pytest==8.2.0       # Runs all unit tests
+
+# ✅ GOOD NEWS: This project uses ONLY Python built-in modules!
+#    (csv, re, os) to run. pytest is only needed for testing.
